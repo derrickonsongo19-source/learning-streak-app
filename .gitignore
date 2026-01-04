@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# App data files
+.streak_tracker.pid
+.learning_streak.json
+
+# Backup files
+*.backup
+*.save
+*_original.py
